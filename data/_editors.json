@@ -1,16 +1,11 @@
 [
     {
         "role": "owner",
-        "name": "lucasestoes",
-        "link": "https://www.youtube.com/@lukeisbes5778"
-    },
-    {
-        "role": "helper",
         "name": "nikole",
         "link": "https://www.youtube.com/@n3ttniko"
     },
     {
-        "role": "helper",
+        "role": "admin",
         "name": "Nyx",
         "link": "https://www.youtube.com/@GDnyx"
     }
